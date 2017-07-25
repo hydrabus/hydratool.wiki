@@ -20,3 +20,6 @@ The actual Hydratool GUI has a main window mainly related to HydraBus+HydraNFC e
 
 The second window (when we click on Terminal icon) is mainly a basic Terminal in order to communicate with HydraBus firmware hydrafw but can be used with any Serial Port ...
 
+In the future this tool could be divided in 2 tools:
+* Tool dedicated to HydraNFC sniffing / commands ...
+* Tool dedicated to USB Serial/UART Terminal supporting VT100 ... (which will be not specific to HydraBus/HydraFW)

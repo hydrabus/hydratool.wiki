@@ -20,7 +20,7 @@ Any feedback / pull request are welcome on this project.
 
 ## Documentation
 
-* The actual Hydratool GUI has a main window mainly related to HydraBus+HydraNFC extension in order to display in realtime HydraNFC sniffed data for more details see https://github.com/hydrabus/hydrafw/wiki/HydraFW-HYDRANFC-guide#sniffer-iso14443a-with-unique-hard-real-time-infinite-trace-mode
+* The actual Hydratool GUI has a main window mainly related to HydraBus+HydraNFC extension in order to display in real-time HydraNFC sniffed data for more details see https://github.com/hydrabus/hydrafw/wiki/HydraFW-HYDRANFC-guide#sniffer-iso14443a-with-unique-hard-real-time-infinite-trace-mode
 
 * The second window (when we click on Terminal icon) is mainly a basic Terminal in order to communicate with HydraBus firmware hydrafw but can be used with any Serial Port ...
 

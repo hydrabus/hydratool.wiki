@@ -24,6 +24,8 @@ Any feedback / pull request are welcome on this project.
 
 * The second window (when we click on Terminal icon) is mainly a basic Terminal in order to communicate with HydraBus firmware hydrafw but can be used with any Serial Port ...
 
+![HydraTool_v0_3_1_0](https://hydrabus.com/wp-content/uploads/2017/07/HydraTool_v0_3_1_0.png)
+
 ## How to Help
 
 * [Task List / TODO](https://github.com/hydrabus/hydratool/wiki/Task-List)
